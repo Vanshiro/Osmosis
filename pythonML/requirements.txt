@@ -1,0 +1,21 @@
+# Pin versions once you've confirmed what works - exact pins matter a lot
+# for ML libraries, since minor version bumps often break model loading.
+
+opencv-python>=4.9.0
+numpy>=1.26.0
+
+# YOLOv11
+ultralytics>=8.3.0
+
+# SAM2 (installed from Meta's repo - not on PyPI under a stable name as of
+# writing; check https://github.com/facebookresearch/sam2 for current
+# install instructions, may require: pip install git+https://github.com/facebookresearch/sam2.git)
+torch>=2.3.0
+torchvision>=0.18.0
+
+# MediaPipe HandLandmarker
+mediapipe>=0.10.14
+
+# Auto-downloads trained model weights from Hugging Face Hub
+huggingface_hub>=0.24.0
+

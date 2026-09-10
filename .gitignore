@@ -1,1 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Model weight files (large binaries - download separately, see BUILDING.md)
+*.pt
+*.task
+python/models/
+
+# CMake build output
+build/
+
+# Object files
 *.o
