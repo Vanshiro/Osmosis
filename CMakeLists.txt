@@ -22,7 +22,7 @@ find_package(nlohmann_json CONFIG REQUIRED)
 # --- Source files (same list as SRC_FILES in your Makefile) ---
 set(SRC_FILES
     main.cpp
-    PythonBridge.cpp
+    bridge/pythonBridge.cpp
     logicLayer/frameProcessing.cpp
     logicLayer/handDetection.cpp
     logicLayer/keyboardDetection.cpp
